@@ -1,7 +1,48 @@
+/* ── Filter ── */
+.project-filters {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.filter-btn {
+  padding: 0.45rem 1.1rem;
+  border-radius: 100px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1.5px solid #dcfce7;
+  background: #fff;
+  color: #4b5563;
+  cursor: pointer;
+  transition: all 0.22s ease;
+}
+
+.filter-btn:hover {
+  border-color: #86efac;
+  color: #16a34a;
+  background: #f0fdf4;
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg, #16a34a, #0d9488);
+  color: #fff;
+  border-color: transparent;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+}
+
+/* ── Grid ── */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
   gap: 1.75rem;
+}
+
+/* Hidden card (filtered out) */
+.project-card.card-hidden {
+  opacity: 0;
+  transform: scale(0.9) !important;
+  pointer-events: none;
 }
 
 /* ── Card base ── */
@@ -15,6 +56,8 @@
   box-shadow: 0 2px 12px rgba(0,0,0,0.04);
   cursor: pointer;
   position: relative;
+  will-change: transform;
+  transform-style: preserve-3d;
   transition:
     transform 0.38s cubic-bezier(.22,.68,0,1.2),
     box-shadow 0.38s ease,

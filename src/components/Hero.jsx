@@ -1,8 +1,13 @@
+import ParticleCanvas from './ParticleCanvas'
+import useTypewriter from '../hooks/useTypewriter'
 import './Hero.css'
 
 const badges = ['ReactJS', 'NextJS', 'NodeJS', 'NestJS', 'Docker']
+const roles = ['Fullstack Developer', 'ReactJS Specialist', 'NodeJS Engineer', 'UI/UX Enthusiast']
 
 export default function Hero() {
+  const typedRole = useTypewriter(roles)
+
   return (
     <section id="hero" className="hero">
       <div className="hero-container">
@@ -26,9 +31,10 @@ export default function Hero() {
         {/* RIGHT — info */}
         <div className="hero-right">
           <p className="hero-greeting animate-fade-up delay-2">Xin chào, tôi là 👋</p>
-          <h1 className="hero-name animate-fade-up delay-3">Tham Lap Phong</h1>
+          <h1 className="hero-name">Tham Lap Phong</h1>
           <h2 className="hero-title animate-fade-up delay-3">
-            <span className="title-highlight">Fullstack</span> Developer
+            <span className="title-highlight">{typedRole}</span>
+            <span className="typing-cursor" aria-hidden="true">|</span>
           </h2>
           <p className="hero-desc animate-fade-up delay-4">
             Tôi xây dựng những ứng dụng web hiện đại, hiệu năng cao từ Frontend đến Backend
@@ -44,6 +50,12 @@ export default function Hero() {
           <div className="hero-actions animate-fade-up delay-5">
             <a href="#projects" className="btn btn-primary">Xem dự án →</a>
             <a href="#contact" className="btn btn-outline">Liên hệ tôi</a>
+            <a href="/cv.pdf" className="btn btn-ghost" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ width: '16px', height: '16px' }}>
+                <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4" /><polyline points="7 10 12 15 17 10" /><line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              Tải CV
+            </a>
           </div>
 
           <div className="hero-socials animate-fade-up delay-5">
@@ -66,6 +78,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-bg" aria-hidden="true">
+        <ParticleCanvas />
         <div className="blob blob-1" />
         <div className="blob blob-2" />
         <div className="blob blob-3" />

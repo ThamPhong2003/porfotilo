@@ -1,10 +1,15 @@
 import useScrollReveal from '../hooks/useScrollReveal'
+import useCountUp from '../hooks/useCountUp'
 import './About.css'
 
 export default function About() {
   const leftRef = useScrollReveal()
   const rightRef = useScrollReveal()
   const eduRef = useScrollReveal()
+
+  const [years, yearsRef] = useCountUp(2)
+  const [projects, projectsRef] = useCountUp(10)
+  const [gpa, gpaRef] = useCountUp(3.28, 1800)
 
   return (
     <section id="about" className="section about">
@@ -35,16 +40,16 @@ export default function About() {
               mượt mà. Khi không code, tôi thích khám phá công nghệ mới và đóng góp open source.
             </p>
             <div className="about-stats">
-              <div className="stat">
-                <div className="stat-number">2+</div>
+              <div className="stat" ref={yearsRef}>
+                <div className="stat-number">{Math.floor(years)}+</div>
                 <div className="stat-label">Năm kinh nghiệm</div>
               </div>
-              <div className="stat">
-                <div className="stat-number">10+</div>
+              <div className="stat" ref={projectsRef}>
+                <div className="stat-number">{Math.floor(projects)}+</div>
                 <div className="stat-label">Dự án hoàn thành</div>
               </div>
-              <div className="stat">
-                <div className="stat-number">3.28</div>
+              <div className="stat" ref={gpaRef}>
+                <div className="stat-number">{gpa.toFixed(2)}</div>
                 <div className="stat-label">GPA / 4.0</div>
               </div>
             </div>
