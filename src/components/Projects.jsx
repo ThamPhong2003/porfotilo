@@ -3,25 +3,46 @@ import './Projects.css'
 
 const projects = [
   {
-    image: null, // TODO: thay bằng link ảnh của bạn
+    image: '/otsv.jpg', // TODO: thay bằng link ảnh của bạn
     title: 'Ôn Thi Sinh Viên',
     desc: 'Nền tảng ôn thi đại học với 400+ khóa học, lộ trình học tập cá nhân hóa và cộng đồng hơn 400.000 sinh viên trên toàn quốc.',
     tags: ['NextJS', 'NodeJS', 'MongoDB', 'NestJS'],
     demo: 'https://onthisinhvien.com',
   },
   {
-    image: null, // TODO: thay bằng link ảnh của bạn
+    image: '/tacmp.png', // TODO: thay bằng link ảnh của bạn
     title: 'Tiếng Anh Cô Mai Phương',
     desc: 'Nền tảng học tiếng Anh trực tuyến với các khóa luyện thi TOEIC, THCS. Tích hợp phòng thi thực chiến và lịch học live.',
     tags: ['ReactJS', 'NodeJS', 'PostgreSQL', 'Docker'],
     demo: 'https://tienganhcomaiphuong.vn',
   },
   {
-    image: null, // TODO: thay bằng link ảnh của bạn
+    image: '/msan.jpeg', // TODO: thay bằng link ảnh của bạn
     title: 'IELTS Ms.An (MSAN)',
     desc: 'Hệ thống luyện thi IELTS & SAT toàn diện — thi thử online như thi thật, khóa học linh hoạt trên web và mobile app.',
     tags: ['NextJS', 'NestJS', 'PostgreSQL', 'Vercel'],
     demo: 'https://msan.vn',
+  },
+  {
+    image: '/vstep.jpeg', // TODO: thêm ảnh thumbnail
+    title: 'On Thi VS TEP',
+    desc: 'Nền tảng ôn luyện và thi thử VS TEP (Vietnam Standardized English Proficiency) trực tuyến, hỗ trợ sinh viên chuẩn bị chứng chỉ tiếng Anh đầu ra.',
+    tags: ['ReactJS', 'NodeJS', 'MongoDB'],
+    demo: 'https://onthivstep.vn',
+  },
+  {
+    image: '/hocaz.png', // TODO: thêm ảnh thumbnail
+    title: 'Hocaz',
+    desc: 'Hệ thống học trực tuyến đa năng với kho khóa học phong phú, giao diện thân thiện và công cụ quản lý lớp học hiệu quả cho giáo viên và học sinh.',
+    tags: ['ReactJS', 'NodeJS', 'PostgreSQL'],
+    demo: 'https://hocaz.vn',
+  },
+  {
+    image: './lydia.png', // TODO: thêm ảnh thumbnail
+    title: 'IELTS Lydia',
+    desc: 'Trung tâm luyện thi IELTS chuyên sâu với lộ trình học cá nhân hóa, bài thi thử sát đề thật và đội ngũ giáo viên bản ngữ giàu kinh nghiệm.',
+    tags: ['ReactJS', 'NodeJS', 'MySQL'],
+    demo: 'https://ieltslydia.com',
   },
 ]
 
